@@ -1,0 +1,48 @@
+{
+  "file": "情动 - 水晶蝶（天明与月儿）1080p.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded": 6326,
+  "seconds_audio": 210.834286,
+  "seconds_video": 210.866667,
+  "seconds_source": 210.83428571428573,
+  "size": 360329069,
+  "video_bps": "13341886",
+  "audio_bps": "319857",
+  "audio_alignment": {
+    "2": {
+      "lag_samples": 0,
+      "correlation": 0.999992
+    },
+    "29": {
+      "lag_samples": 0,
+      "correlation": 0.999993
+    },
+    "74": {
+      "lag_samples": 0,
+      "correlation": 0.99998
+    },
+    "112": {
+      "lag_samples": 0,
+      "correlation": 0.999982
+    },
+    "149": {
+      "lag_samples": 0,
+      "correlation": 0.999977
+    },
+    "180": {
+      "lag_samples": 0,
+      "correlation": 0.999982
+    },
+    "205": {
+      "lag_samples": 0,
+      "correlation": 0.999989
+    }
+  },
+  "black_frames": [],
+  "shot_count": 83,
+  "source_count": 72,
+  "lyric_count": 24,
+  "sha256": "55d260c5c668fec12a731db691cc1434b2e38275dcc667a18d05932633797c45"
+}
